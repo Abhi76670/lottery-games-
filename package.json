@@ -1,0 +1,23 @@
+{
+  "name": "yaarwin-lottery-games-ts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TypeScript backend (Vercel/Express/Supabase) + React TSX UI components for K3, 5D, and TRX WinGo matching Yaarwin rules, odds, rounds, and green UI.",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "tsc -p tsconfig.test.json && node --test dist/test/tests/lottery.test.js",
+    "build:server": "tsc -p tsconfig.server.json"
+  },
+  "peerDependencies": {
+    "react": ">=18.2.0",
+    "react-dom": ">=18.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "react": "^19.0.0",
+    "typescript": "^5.7.0"
+  }
+}
